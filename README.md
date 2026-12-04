@@ -1,6 +1,9 @@
 # Walmart Sales & Profitability Analysis (Python + MySQL)
 
 ## Overview
+<img width="2752" height="1536" alt="Walmart_workflow" src="https://github.com/user-attachments/assets/991f3523-b231-47b3-9442-72d0453743ae" />
+
+
 An end-to-end retail data analysis project examining **10,000+ Walmart sales transactions** across 100 branches and 98 cities (2019–2023). The project uses **Python** for data cleaning, validation, and database ingestion, combined with **MySQL** to answer business questions around branch performance, category profitability, payment habits, shopping shifts, and year-over-year revenue changes.
 
 ## Tech Stack
