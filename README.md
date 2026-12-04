@@ -46,8 +46,8 @@ An end-to-end retail data analysis project examining **10,000+ Walmart sales tra
 ## How to Run Locally
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+ git clone https://github.com/Arathiits/walmart_sales_sql_python_project.git
+cd walmart_sales_sql_python_project
    ```
 2. **Install dependencies**
    ```bash
